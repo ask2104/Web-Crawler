@@ -1,0 +1,22 @@
+[
+  {"query":"small language models understanding compass directions","relevant":{"2611.41807":3,"2611.41819":1}},
+  {"query":"AI agents verifying mechanical designs","relevant":{"2611.41809":3,"2611.41820":2,"2611.41846":1}},
+  {"query":"saving memory when reversing a function","relevant":{"2611.41810":3}},
+  {"query":"safe control handoff in unknown systems","relevant":{"2611.41811":3,"2611.41841":2}},
+  {"query":"learning logical meaning from examples","relevant":{"2611.41815":3,"2611.41836":1}},
+  {"query":"clustering graphs while removing vertices","relevant":{"2611.41816":3,"2611.41866":1}},
+  {"query":"transformer inference with adjustable width","relevant":{"2611.41819":3,"2611.41807":2}},
+  {"query":"automatically refactor Lean theorem proofs","relevant":{"2611.41820":3,"2611.41809":1}},
+  {"query":"measuring alignment between generated audio and text","relevant":{"2611.41822":3}},
+  {"query":"adapting image denoisers from only a few examples","relevant":{"2611.41823":3,"2611.41864":1}},
+  {"query":"medical image segmentation using visual context","relevant":{"2611.41825":3,"2611.41840":2}},
+  {"query":"planning agents improving their internal world models","relevant":{"2611.41827":3,"2611.41846":1}},
+  {"query":"fair allocation with envy guarantees","relevant":{"2611.41829":3}},
+  {"query":"studying moral norms in large language models","relevant":{"2611.41836":3,"2611.41807":1}},
+  {"query":"predicting human movement using motion-aware graph networks","relevant":{"2611.41838":3,"2611.41846":1}},
+  {"query":"preventing AI agents from leaking sensitive information through shell commands","relevant":{"2611.41839":3,"2611.41820":1}},
+  {"query":"classifying cancer tissue from histology images","relevant":{"2611.41840":3,"2611.41825":2}},
+  {"query":"certifying safe power grid frequency control","relevant":{"2611.41841":3,"2611.41811":2,"2611.41852":1,"2611.41855":1}},
+  {"query":"forecasting data center load changes from power measurements","relevant":{"2611.41852":3,"2611.41855":2,"2611.41841":1}},
+  {"query":"reinforcement learning with verifiable rewards and replay","relevant":{"2611.41862":3,"2611.41827":1}}
+]

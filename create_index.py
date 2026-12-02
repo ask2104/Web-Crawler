@@ -1,44 +1,61 @@
-import time
-import pickle
+import argparse
+import logging
 import os
+import pickle
+import time
+from pathlib import Path
+
+from autocomplete import build_trie
 from crawler import bfs_crawler
 from database import get_all_pages
 from indexer import build_index
-from autocomplete import build_trie
 from semantic import build_embeddings
 
-os.makedirs("storage", exist_ok=True)
+ROOT = Path(__file__).resolve().parent
+STORAGE = ROOT / "storage"
 
-print("Step 1: Crawling...")
-bfs_crawler("https://arxiv.org/list/cs/recent", max_depth=1, max_pages=30)
 
-print("Step 2: Loading pages from DB...")
-pages = get_all_pages()
-print("Pages:", len(pages))
+def save_pickle(name, value):
+    destination = STORAGE / name
+    temporary = destination.with_suffix(destination.suffix + ".tmp")
+    with temporary.open("wb") as stream:
+        pickle.dump(value, stream, protocol=pickle.HIGHEST_PROTOCOL)
+    os.replace(temporary, destination)
 
-if len(pages) == 0:
-    print("No pages found. Exiting.")
-    exit()
 
-print("Step 3: Building index...")
-start = time.time()
+def main():
+    parser = argparse.ArgumentParser(description="Crawl a site and build its search indexes")
+    parser.add_argument("--url", default="https://arxiv.org/list/cs/recent")
+    parser.add_argument("--depth", type=int, default=1)
+    parser.add_argument("--pages", type=int, default=30)
+    parser.add_argument("--workers", type=int, default=5)
+    parser.add_argument("--delay", type=float, default=1.0, help="minimum seconds between crawl batches")
+    parser.add_argument("--include", default="", help="only follow URLs containing this text")
+    parser.add_argument("--prune-days", type=int, default=0, help="remove pages not refreshed in this many days")
+    args = parser.parse_args()
 
-index = build_index(pages)
-trie = build_trie(index.keys())
-embeddings, urls = build_embeddings(pages)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    STORAGE.mkdir(exist_ok=True)
+    started = time.monotonic()
+    def progress(done, limit, url):
+        logging.info("Progress %d/%d: %s", done, limit, url)
 
-end = time.time()
+    bfs_crawler(args.url, max_depth=args.depth, max_pages=args.pages, workers=args.workers,
+                delay=args.delay, include=args.include, progress=progress)
+    pages = get_all_pages()
+    if not pages:
+        parser.error("No pages were crawled; check the URL and network connection")
 
-print("Docs:", len(pages))
-print("Time:", round(end - start, 2))
+    if args.prune_days > 0:
+        from database import prune_stale
+        logging.info("Removed %d stale pages", prune_stale(args.prune_days))
+        pages = get_all_pages()
+    index = build_index(pages)
+    save_pickle("index.pkl", index)
+    save_pickle("trie.pkl", build_trie(index.keys()))
+    save_pickle("semantic.pkl", build_embeddings(pages))
+    logging.info("Indexed %d pages in %.1f seconds", len(pages), time.monotonic() - started)
 
-with open("storage/index.pkl", "wb") as f:
-    pickle.dump(index, f)
 
-with open("storage/trie.pkl", "wb") as f:
-    pickle.dump(trie, f)
-
-with open("storage/semantic.pkl", "wb") as f:
-    pickle.dump((embeddings, urls), f)
-
-print("Saved all files.")
+if __name__ == "__main__":
+    main()

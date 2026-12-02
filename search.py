@@ -1,13 +1,11 @@
+import re
 from collections import defaultdict
 
-def search(query, index):
-    words = query.lower().split()
+
+def search(query, index, limit=50):
+    words = set(re.findall(r"\b[a-z]{2,}\b", query.lower()))
     scores = defaultdict(float)
-
-    for w in words:
-        if w in index:
-            for url, s in index[w].items():
-                scores[url] += s
-
-    ranked = sorted(scores.items(), key=lambda x: x[1], reverse=True)
-    return [u for u, _ in ranked]
+    for word in words:
+        for url, score in index.get(word, {}).items():
+            scores[url] += float(score)
+    return [url for url, _ in sorted(scores.items(), key=lambda item: (-item[1], item[0]))[:limit]]

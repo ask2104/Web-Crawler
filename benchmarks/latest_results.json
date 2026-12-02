@@ -1,0 +1,798 @@
+{
+  "run_timestamp_utc": "2026-12-02T05:50:19+00:00",
+  "python_version": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "query_set_sha256": "bd492ed463da28b0c679aca5114843b3abc64bcff0190820c694275ca023cd9c",
+  "corpus_pages": 165,
+  "benchmark_queries": 20,
+  "keyword": {
+    "method": "keyword",
+    "queries": 20,
+    "precision_at_5": 0.3,
+    "ndcg_at_10": 0.8579306444700608,
+    "mrr_at_10": 0.8979166666666667,
+    "mean_query_ms": 0.07941499934531748,
+    "median_query_ms": 0.07000000186963007,
+    "p95_query_ms": 0.10900000052060932,
+    "per_query": [
+      {
+        "query": "small language models understanding compass directions",
+        "relevant_grades": {
+          "2611.41807": 3,
+          "2611.41819": 1
+        },
+        "top_5_ids": [
+          "2611.41807",
+          "2611.41871",
+          "2611.41836",
+          "2611.41874",
+          "2611.41825"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.2486000012140721
+      },
+      {
+        "query": "AI agents verifying mechanical designs",
+        "relevant_grades": {
+          "2611.41809": 3,
+          "2611.41820": 2,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41879",
+          "2611.41871",
+          "2611.41829",
+          "2611.41869",
+          "2611.41839"
+        ],
+        "first_relevant_rank": 8,
+        "precision_at_5": 0.0,
+        "ndcg_at_10": 0.26587618379378547,
+        "mrr_at_10": 0.125,
+        "query_ms": 0.03399999695830047
+      },
+      {
+        "query": "saving memory when reversing a function",
+        "relevant_grades": {
+          "2611.41810": 3
+        },
+        "top_5_ids": [
+          "2611.41810",
+          "2611.41849",
+          "2611.41885",
+          "2611.41883",
+          "2611.41909"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.05190000229049474
+      },
+      {
+        "query": "safe control handoff in unknown systems",
+        "relevant_grades": {
+          "2611.41811": 3,
+          "2611.41841": 2
+        },
+        "top_5_ids": [
+          "2611.41811",
+          "2611.41885",
+          "2611.41855",
+          "2611.41841",
+          "https://arxiv.org/"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.9324441894571632,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.09130001126322895
+      },
+      {
+        "query": "learning logical meaning from examples",
+        "relevant_grades": {
+          "2611.41815": 3,
+          "2611.41836": 1
+        },
+        "top_5_ids": [
+          "2611.41815",
+          "https://arxiv.org/list/cs/recent?skip=4600&show=50",
+          "https://arxiv.org/list/cs/recent?skip=7450&show=50",
+          "2611.41888",
+          "https://arxiv.org/list/cs/recent?skip=5650&show=50"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.07049999840091914
+      },
+      {
+        "query": "clustering graphs while removing vertices",
+        "relevant_grades": {
+          "2611.41816": 3,
+          "2611.41866": 1
+        },
+        "top_5_ids": [
+          "2611.41816",
+          "2611.41887",
+          "2611.41866",
+          "2611.41894",
+          "2611.41838"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.9828422279067397,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.046899993321858346
+      },
+      {
+        "query": "transformer inference with adjustable width",
+        "relevant_grades": {
+          "2611.41819": 3,
+          "2611.41807": 2
+        },
+        "top_5_ids": [
+          "2611.41819",
+          "2611.41903",
+          "2611.41840",
+          "2611.41866",
+          "2611.41862"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.7871546029909718,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.06399999256245792
+      },
+      {
+        "query": "automatically refactor Lean theorem proofs",
+        "relevant_grades": {
+          "2611.41820": 3,
+          "2611.41809": 1
+        },
+        "top_5_ids": [
+          "2611.41820",
+          "2611.41815",
+          "2611.41809",
+          "2611.41829",
+          "2611.41887"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.9828422279067397,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.01789999078027904
+      },
+      {
+        "query": "measuring alignment between generated audio and text",
+        "relevant_grades": {
+          "2611.41822": 3
+        },
+        "top_5_ids": [
+          "2611.41822",
+          "2611.41870",
+          "https://arxiv.org/",
+          "2611.41827",
+          "2611.41871"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.08469999011140317
+      },
+      {
+        "query": "adapting image denoisers from only a few examples",
+        "relevant_grades": {
+          "2611.41823": 3,
+          "2611.41864": 1
+        },
+        "top_5_ids": [
+          "2611.41825",
+          "2611.41904",
+          "2611.41823",
+          "2611.41864",
+          "2611.41905"
+        ],
+        "first_relevant_rank": 3,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.5150979874023532,
+        "mrr_at_10": 0.3333333333333333,
+        "query_ms": 0.10900000052060932
+      },
+      {
+        "query": "medical image segmentation using visual context",
+        "relevant_grades": {
+          "2611.41825": 3,
+          "2611.41840": 2
+        },
+        "top_5_ids": [
+          "2611.41825",
+          "2611.41879",
+          "2611.41909",
+          "2611.41840",
+          "2611.41904"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.9324441894571632,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.08970001363195479
+      },
+      {
+        "query": "planning agents improving their internal world models",
+        "relevant_grades": {
+          "2611.41827": 3,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41879",
+          "2611.41827",
+          "2611.41829",
+          "2611.41869",
+          "2611.41883"
+        ],
+        "first_relevant_rank": 2,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.5787641110093001,
+        "mrr_at_10": 0.5,
+        "query_ms": 0.08240000170189887
+      },
+      {
+        "query": "fair allocation with envy guarantees",
+        "relevant_grades": {
+          "2611.41829": 3
+        },
+        "top_5_ids": [
+          "2611.41829",
+          "2611.41893",
+          "2611.41885",
+          "2611.41866",
+          "2611.41903"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.06180000491440296
+      },
+      {
+        "query": "studying moral norms in large language models",
+        "relevant_grades": {
+          "2611.41836": 3,
+          "2611.41807": 1
+        },
+        "top_5_ids": [
+          "2611.41836",
+          "2611.41807",
+          "2611.41871",
+          "2611.41874",
+          "2611.41825"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.06350000330712646
+      },
+      {
+        "query": "predicting human movement using motion-aware graph networks",
+        "relevant_grades": {
+          "2611.41838": 3,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41838",
+          "2611.41866",
+          "2611.41907",
+          "2611.41894",
+          "2611.41849"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.069500005338341
+      },
+      {
+        "query": "preventing AI agents from leaking sensitive information through shell commands",
+        "relevant_grades": {
+          "2611.41839": 3,
+          "2611.41820": 1
+        },
+        "top_5_ids": [
+          "2611.41839",
+          "2611.41879",
+          "2611.41829",
+          "2611.41843",
+          "2611.41869"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.09499999578110874
+      },
+      {
+        "query": "classifying cancer tissue from histology images",
+        "relevant_grades": {
+          "2611.41840": 3,
+          "2611.41825": 2
+        },
+        "top_5_ids": [
+          "2611.41840",
+          "2611.41893",
+          "https://arxiv.org/list/cs/recent?skip=5650&show=50",
+          "2611.41871",
+          "2611.41864"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9073218002554915,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.06350000330712646
+      },
+      {
+        "query": "certifying safe power grid frequency control",
+        "relevant_grades": {
+          "2611.41841": 3,
+          "2611.41811": 2,
+          "2611.41852": 1,
+          "2611.41855": 1
+        },
+        "top_5_ids": [
+          "2611.41855",
+          "2611.41811",
+          "2611.41841",
+          "2611.41852",
+          "2611.41885"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.6946088014820205,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.04549999721348286
+      },
+      {
+        "query": "forecasting data center load changes from power measurements",
+        "relevant_grades": {
+          "2611.41852": 3,
+          "2611.41855": 2,
+          "2611.41841": 1
+        },
+        "top_5_ids": [
+          "2611.41852",
+          "2611.41855",
+          "2611.41901",
+          "2611.41841",
+          "2611.41887"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.6,
+        "ndcg_at_10": 0.9926195041747018,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.10219999239780009
+      },
+      {
+        "query": "reinforcement learning with verifiable rewards and replay",
+        "relevant_grades": {
+          "2611.41862": 3,
+          "2611.41827": 1
+        },
+        "top_5_ids": [
+          "2611.41862",
+          "2611.41888",
+          "2611.41887",
+          "https://arxiv.org/",
+          "2611.41903"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 0.09639999188948423
+      }
+    ]
+  },
+  "fts5": {
+    "method": "fts5",
+    "queries": 20,
+    "precision_at_5": 0.29000000000000004,
+    "ndcg_at_10": 0.874176123209097,
+    "mrr_at_10": 0.925,
+    "mean_query_ms": 5.065555000328459,
+    "median_query_ms": 4.733250003482681,
+    "p95_query_ms": 6.855500003439374,
+    "per_query": [
+      {
+        "query": "small language models understanding compass directions",
+        "relevant_grades": {
+          "2611.41807": 3,
+          "2611.41819": 1
+        },
+        "top_5_ids": [
+          "2611.41807",
+          "2611.41879",
+          "2611.41836",
+          "2611.41908",
+          "2611.41887"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 9.812500007683411
+      },
+      {
+        "query": "AI agents verifying mechanical designs",
+        "relevant_grades": {
+          "2611.41809": 3,
+          "2611.41820": 2,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41871",
+          "2611.41809",
+          "https://arxiv.org/list/cs/recent?skip=50&show=50",
+          "2611.41904",
+          "2611.41811"
+        ],
+        "first_relevant_rank": 2,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.47020199776783905,
+        "mrr_at_10": 0.5,
+        "query_ms": 4.114299998036586
+      },
+      {
+        "query": "saving memory when reversing a function",
+        "relevant_grades": {
+          "2611.41810": 3
+        },
+        "top_5_ids": [
+          "2611.41810",
+          "2611.41901",
+          "2611.41866",
+          "https://arxiv.org/list/cs/recent?skip=5650&show=50",
+          "2611.41909"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.611399999703281
+      },
+      {
+        "query": "safe control handoff in unknown systems",
+        "relevant_grades": {
+          "2611.41811": 3,
+          "2611.41841": 2
+        },
+        "top_5_ids": [
+          "2611.41811",
+          "https://arxiv.org/list/cs/recent?skip=150&show=50",
+          "2611.41885",
+          "2611.41855",
+          "2611.41910"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.8935773014954859,
+        "mrr_at_10": 1.0,
+        "query_ms": 6.855500003439374
+      },
+      {
+        "query": "learning logical meaning from examples",
+        "relevant_grades": {
+          "2611.41815": 3,
+          "2611.41836": 1
+        },
+        "top_5_ids": [
+          "2611.41815",
+          "2611.41884",
+          "2611.41806",
+          "2611.41903",
+          "2611.41840"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 5.236299999523908
+      },
+      {
+        "query": "clustering graphs while removing vertices",
+        "relevant_grades": {
+          "2611.41816": 3,
+          "2611.41866": 1
+        },
+        "top_5_ids": [
+          "2611.41816",
+          "2611.41894",
+          "2611.41829",
+          "2611.41887",
+          "https://arxiv.org/list/cs/new"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9610012895088121,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.292900004656985
+      },
+      {
+        "query": "transformer inference with adjustable width",
+        "relevant_grades": {
+          "2611.41819": 3,
+          "2611.41807": 2
+        },
+        "top_5_ids": [
+          "2611.41903",
+          "2611.41819",
+          "2611.41825",
+          "2611.41893",
+          "2611.41907"
+        ],
+        "first_relevant_rank": 2,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.4966392596877323,
+        "mrr_at_10": 0.5,
+        "query_ms": 5.477700004121289
+      },
+      {
+        "query": "automatically refactor Lean theorem proofs",
+        "relevant_grades": {
+          "2611.41820": 3,
+          "2611.41809": 1
+        },
+        "top_5_ids": [
+          "2611.41820",
+          "2611.41809",
+          "2611.41815",
+          "2611.41894",
+          "2611.41829"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 3.6680999910458922
+      },
+      {
+        "query": "measuring alignment between generated audio and text",
+        "relevant_grades": {
+          "2611.41822": 3
+        },
+        "top_5_ids": [
+          "2611.41822",
+          "2611.41869",
+          "2611.41864",
+          "2611.41838",
+          "2611.41836"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.6818999981042
+      },
+      {
+        "query": "adapting image denoisers from only a few examples",
+        "relevant_grades": {
+          "2611.41823": 3,
+          "2611.41864": 1
+        },
+        "top_5_ids": [
+          "2611.41823",
+          "2611.41825",
+          "2611.41869",
+          "2611.41884",
+          "2611.41907"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 5.645700002787635
+      },
+      {
+        "query": "medical image segmentation using visual context",
+        "relevant_grades": {
+          "2611.41825": 3,
+          "2611.41840": 2
+        },
+        "top_5_ids": [
+          "2611.41825",
+          "2611.41840",
+          "https://arxiv.org/list/cs/recent?skip=5650&show=50",
+          "https://arxiv.org/list/cs/recent?skip=3650&show=50",
+          "2611.41846"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.985599996871315
+      },
+      {
+        "query": "planning agents improving their internal world models",
+        "relevant_grades": {
+          "2611.41827": 3,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41879",
+          "2611.41827",
+          "2611.41910",
+          "2611.41883",
+          "2611.41908"
+        ],
+        "first_relevant_rank": 2,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.5787641110093001,
+        "mrr_at_10": 0.5,
+        "query_ms": 4.550600002403371
+      },
+      {
+        "query": "fair allocation with envy guarantees",
+        "relevant_grades": {
+          "2611.41829": 3
+        },
+        "top_5_ids": [
+          "2611.41829",
+          "2611.41893",
+          "2611.41811",
+          "2611.41885",
+          "https://arxiv.org/list/cs/recent?skip=4600&show=50"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.745700003695674
+      },
+      {
+        "query": "studying moral norms in large language models",
+        "relevant_grades": {
+          "2611.41836": 3,
+          "2611.41807": 1
+        },
+        "top_5_ids": [
+          "2611.41836",
+          "2611.41906",
+          "2611.41807",
+          "2611.41866",
+          "2611.41869"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.9828422279067397,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.65220000478439
+      },
+      {
+        "query": "predicting human movement using motion-aware graph networks",
+        "relevant_grades": {
+          "2611.41838": 3,
+          "2611.41846": 1
+        },
+        "top_5_ids": [
+          "2611.41838",
+          "2611.41827",
+          "2611.41903",
+          "2611.41888",
+          "https://arxiv.org/list/cs/recent?skip=0&show=2000"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.133399997954257
+      },
+      {
+        "query": "preventing AI agents from leaking sensitive information through shell commands",
+        "relevant_grades": {
+          "2611.41839": 3,
+          "2611.41820": 1
+        },
+        "top_5_ids": [
+          "2611.41839",
+          "2611.41908",
+          "2611.41888",
+          "https://arxiv.org/list/cs/recent?skip=0&show=2000",
+          "https://arxiv.org/list/cs/recent?skip=0&show=100"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 5.275100003927946
+      },
+      {
+        "query": "classifying cancer tissue from histology images",
+        "relevant_grades": {
+          "2611.41840": 3,
+          "2611.41825": 2
+        },
+        "top_5_ids": [
+          "2611.41840",
+          "https://arxiv.org/list/cs/recent?skip=5650&show=50",
+          "2611.41825",
+          "https://arxiv.org/list/cs/recent?skip=2050&show=50",
+          "https://arxiv.org/list/cs/recent?skip=0&show=2000"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.4,
+        "ndcg_at_10": 0.95583058934618,
+        "mrr_at_10": 1.0,
+        "query_ms": 5.484899986186065
+      },
+      {
+        "query": "certifying safe power grid frequency control",
+        "relevant_grades": {
+          "2611.41841": 3,
+          "2611.41811": 2,
+          "2611.41852": 1,
+          "2611.41855": 1
+        },
+        "top_5_ids": [
+          "2611.41852",
+          "2611.41811",
+          "2611.41885",
+          "2611.41841",
+          "2611.41855"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.6407492111821085,
+        "mrr_at_10": 1.0,
+        "query_ms": 3.2202000002143905
+      },
+      {
+        "query": "forecasting data center load changes from power measurements",
+        "relevant_grades": {
+          "2611.41852": 3,
+          "2611.41855": 2,
+          "2611.41841": 1
+        },
+        "top_5_ids": [
+          "2611.41852",
+          "2611.41855",
+          "2611.41841",
+          "2611.41880",
+          "2611.41839"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.6,
+        "ndcg_at_10": 1.0,
+        "mrr_at_10": 1.0,
+        "query_ms": 4.720800003269687
+      },
+      {
+        "query": "reinforcement learning with verifiable rewards and replay",
+        "relevant_grades": {
+          "2611.41862": 3,
+          "2611.41827": 1
+        },
+        "top_5_ids": [
+          "2611.41862",
+          "https://arxiv.org/list/cs/recent?skip=0&show=25",
+          "https://arxiv.org/list/cs/recent?skip=0&show=2000",
+          "https://arxiv.org/list/cs/recent?skip=0&show=100",
+          "https://arxiv.org/list/cs/recent"
+        ],
+        "first_relevant_rank": 1,
+        "precision_at_5": 0.2,
+        "ndcg_at_10": 0.9173194127129571,
+        "mrr_at_10": 1.0,
+        "query_ms": 5.14629999815952
+      }
+    ]
+  },
+  "semantic": null,
+  "semantic_error": "RuntimeError: Cannot send a request, as the client has been closed.",
+  "semantic_model_load_ms": null
+}

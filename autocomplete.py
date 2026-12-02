@@ -8,6 +8,7 @@ def build_trie(words):
     return trie
 
 def suggest(trie, prefix):
+    prefix = prefix.lower().strip()
     node = trie
     for c in prefix:
         if c not in node:

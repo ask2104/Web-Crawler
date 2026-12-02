@@ -5,14 +5,15 @@ import math
 def build_index(pages):
     index = defaultdict(dict)
     doc_count = defaultdict(int)
-    total_docs = len(pages)
+    total_docs = 0
 
     for url, title, content in pages:
-        text = (title + " " + content).lower()
+        text = f"{title or ''} {content or ''}".lower()
         words = re.findall(r"\b[a-z]{3,}\b", text)
 
         if len(words) == 0:
             continue
+        total_docs += 1
 
         freq = defaultdict(int)
         for w in words:
@@ -24,7 +25,7 @@ def build_index(pages):
             doc_count[word] += 1
 
     for word in index:
-        idf = math.log((total_docs + 1) / (doc_count[word] + 1))
+        idf = math.log((total_docs + 1) / (doc_count[word] + 1)) + 1
         for url in index[word]:
             index[word][url] *= idf
 
